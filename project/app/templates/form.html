@@ -1,0 +1,9 @@
+<form action="{% url 'f'%}" method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    name: <input type="text" name="name"> <br> <br>
+    email: <input type="email" name="email"> <br> <br>
+    contact: <input type="number" name="contact"> <br> <br>
+    image: <input type="file" name="image"> <br> <br>
+    video: <input type="file" name="video"> <br> <br>
+    <input type="submit">
+</form>
